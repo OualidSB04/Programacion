@@ -1,0 +1,46 @@
+body, html {
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+  font-family: sans-serif;
+}
+body {
+  background: lightgray;
+}
+header, main, footer {
+  width: 600px;
+  margin: 0px auto;
+  background: white;
+  padding: 20px;
+}
+header {
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 0px;
+}
+nav a { text-decoration: none; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+}
+input { padding: 8px; }
+footer {
+  text-align: center;
+  margin-top: 10px;
+}
